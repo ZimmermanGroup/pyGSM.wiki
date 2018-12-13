@@ -11,12 +11,9 @@ To prepare our users for this radically new system we outline the basic building
 * geometry optimization
 * minimum energy crossing point optimization
 * minimum energy conical intersection optimization
-* single-ended GSM (no exact TS optimization yet)
-* double-ended GSM (no exact TS optimization yet)
-
-## In development
-* single-ended GSM for crossings points and conical intersections 
-* exact TS optimization 
+* single-ended GSM 
+* double-ended GSM
+* single-ended MECP/MECI optimization
 
 ## Future
 * single-ended and double-ended GSM for seams 
