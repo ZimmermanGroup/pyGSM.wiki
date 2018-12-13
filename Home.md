@@ -7,6 +7,8 @@ There are a number of changes to this code from the previous code, most greatly 
 
 To prepare our users for this radically new system we outline the basic building blocks in the pages that follow. 
 
+Also, please see complete examples in the examples folder of the repository.
+
 ## Current Capabilities
 * geometry optimization
 * minimum energy crossing point optimization
