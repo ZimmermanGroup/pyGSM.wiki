@@ -17,6 +17,4 @@ Also, please see complete examples in the examples folder of the repository.
 * double-ended GSM
 * single-ended MECP/MECI optimization
 
-## Future
-* single-ended and double-ended GSM for seams 
-* hybrid delocalized condensed-phase 
+
