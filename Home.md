@@ -5,8 +5,6 @@ PyGSM is a reaction path and geometry optimization package. GSM was previously w
 
 There are a number of changes to this code from the previous code, most greatly is the use of the level of theory object, potential energy surface object, and the separation of the GSM subtypes (e.g. single-ended and double-ended). These changes allow for greater modularity but require understanding the building blocks. 
 
-To prepare our users for this radically new system we outline the basic building blocks in the pages that follow. 
-
 Also, please see complete examples in the examples folder of the repository.
 
 ## Current Capabilities
